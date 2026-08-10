@@ -84,8 +84,3 @@ input::placeholder{
     border-radius: 5px;
     padding: 5px;
 }
-
-.justifyContent {
-    display: flex;
-    justify-content: space-between;
-}
