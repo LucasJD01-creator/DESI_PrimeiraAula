@@ -89,6 +89,7 @@ button {
     padding: 10px;
 }
 
+<<<<<<< Updated upstream
 .flexbox {
     align-items: baseline; /* alinha os elementos verticalmente */
     display: flex;
@@ -122,5 +123,41 @@ button {
 }
 
 .textUp {
+=======
+.gridLayout {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr; /* seta a quantidade de colunas e o tamanho delas */
+    /* grid-template-rows: */
+    gap: 20px;
+    justify-items: center ; /* alinha o eixo horizontal */
+    align-items: center; /* alinha o eixo vertical */
+    /* place-items: center; --> atalho para alinhar o eixo horizontal e vertical */ 
+}
+
+.item {
+  align-items: center;
+  background-color: rgb(57, 18, 165);
+  width: 100px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  height: 100px;
+  width: 100px;  
+}
+
+.flexbox {
+    align-items: baseline;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+
+.bigger {
+    height: 200px;
+}
+
+.textUP {
+>>>>>>> Stashed changes
     align-items: start;
 }
