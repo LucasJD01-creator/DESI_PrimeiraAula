@@ -82,3 +82,45 @@ button {
     border-radius: 5px;
     padding: 5px;
 }
+
+.container {
+    border: 1px solid #0A2640;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.flexbox {
+    align-items: baseline; /* alinha os elementos verticalmente */
+    display: flex;
+    flex-direction: row;
+    gap: 10px; /* espaçamento entre os elementos */
+    justify-content: space-evenly; /* alinha os elementos horizontalmente */
+}
+
+.gridLayout {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr; /* seta a quantidade de colunas e o tamanho delas */
+    /* grid-template-rows: ; --> seta a quantidade e o tamanho de linhas*/
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+    /* place-items: center; --> "atalho" para alinhar o eixo horizontal e vertical ao mesmo tempo */
+}
+
+.item {
+    align-items: center;
+    background-color: #0F48B1;
+    border-radius: 5px;
+    display: flex;
+    height: 100px;
+    justify-content: center;
+    width: 100px;
+}
+
+.bigger {
+    height: 150px;
+}
+
+.textUp {
+    align-items: start;
+}
