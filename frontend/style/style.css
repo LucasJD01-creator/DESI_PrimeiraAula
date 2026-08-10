@@ -42,41 +42,39 @@ input, select, textarea {
     border: 1px solid #0A2640;
     border-radius: 5px;
     color: #F0FFF4;
+    font-size: 16px;
     padding: 5px;
+    &:focus {
+        outline: none;
+    }
+    &::placeholder {
+        color: #65806e;
+    }
 }
 
-input:focus, select:focus, textarea:focus {
-    outline: none;
-}
-
-input::placeholder{
-    color: #A8B8AD;
+button {
+    border: none;
+    border-radius: 5px;
+    color: #F0FFF4;
+    font-size: 16px;
+    height: 40px;
+    width: 80px;
 }
 
 #reset {
     background-color: #FF383C;
-    border: none;
-    border-radius: 5px;
-    color: #F0FFF4;
-    height: 40px;
-    width: 80px;
     &:hover {
         background-color: #B91C20;
         cursor: pointer;
-    };
+    }
 }
 
 #submit {
     background-color: #34C759;
-    border: none;
-    border-radius: 5px;
-    color: #F0FFF4;
-    height: 40px;
-    width: 80px;
     &:hover {
         background-color: #218C3C;
         cursor: pointer;
-    };
+    }
 }
 
 .divVsSpan {
