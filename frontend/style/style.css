@@ -1,31 +1,48 @@
-/* # --> id
-. --> class */
+/* 
+    # --> id
+    . --> class
+*/
 
-body, h1, h2, h3, h4, h5, h6, p { 
+body {
+    background-color: #00091B;
+    color: #F0FFF4;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6, p{
     margin: 0;
 }
 
-#div {
-    background-color: aqua;
-}
-
-#span {
-    background-color: yellow;
-}
-
 .section {
-    background-color: pink!important;
-    color: dodgerblue;
-    border: 2px dashed darkorchid;
+    background-color: #021730;
+    border: 1px solid #0A2640;
     border-radius: 10px;
-    margin: 10px;
-    padding: 10px;
+    margin: 20px;
+    padding: 20px;
+}
+
+a {
+    color: #0F48B1;
+    &:hover {
+        color: #08327F;
+        cursor: pointer;
+    }
+}
+
+img, video {
+    width: 300px;
+    height: auto;
 }
 
 input, select, textarea {
-    border: 2px solid brown;
-    background-color: lightsalmon;
-    color: dodgerblue;
+    background-color: #00091B;
+    border: 1px solid #0A2640;
+    border-radius: 5px;
+    color: #F0FFF4;
+    padding: 5px;
 }
 
 input:focus, select:focus, textarea:focus {
@@ -33,27 +50,42 @@ input:focus, select:focus, textarea:focus {
 }
 
 input::placeholder{
-    color: brown;
+    color: #A8B8AD;
 }
 
 #reset {
-    background-color: tomato;
+    background-color: #FF383C;
     border: none;
-    color: brown;
-    padding: 10px;
+    border-radius: 5px;
+    color: #F0FFF4;
+    height: 40px;
+    width: 80px;
+    &:hover {
+        background-color: #B91C20;
+        cursor: pointer;
+    };
 }
 
 #submit {
-    background-color: chartreuse;
+    background-color: #34C759;
     border: none;
-    color: darkolivegreen;
-    width: 75px;
+    border-radius: 5px;
+    color: #F0FFF4;
     height: 40px;
+    width: 80px;
+    &:hover {
+        background-color: #218C3C;
+        cursor: pointer;
+    };
 }
 
-a {
-    display: inline-block;
-    color: forestgreen;
-    text-decoration: overline;
-    transform: rotate(180deg);
+.divVsSpan {
+    background-color: #0F48B1;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.justifyContent {
+    display: flex;
+    justify-content: space-between;
 }
